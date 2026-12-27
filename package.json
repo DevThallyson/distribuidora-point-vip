@@ -1,0 +1,12 @@
+{
+  "name": "distribuidora-point-vip",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Site oficial interativo 3D da Distribuidora Point Vip em Ibiporã – PR com conformidade LGPD e Google Consent Mode v2.",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "start": "node server.js"
+  }
+}

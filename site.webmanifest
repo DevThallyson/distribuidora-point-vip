@@ -1,0 +1,10 @@
+{
+  "name": "Distribuidora Point Vip — Ibiporã, PR",
+  "short_name": "Point Vip",
+  "description": "Distribuidora de bebidas, destilados, cervejas geladas e copões montados em Ibiporã – PR.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0c0a08",
+  "theme_color": "#0c0a08",
+  "lang": "pt-BR"
+}

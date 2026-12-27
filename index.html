@@ -1,0 +1,1002 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Distribuidora Point Vip | Bebidas, Destilados &amp; Copões em Ibiporã – PR</title>
+  <meta name="description" content="Distribuidora Point Vip em Ibiporã (PR): cervejas trincando, Jack Daniel's, Red Label, Gin Tanqueray, copões montados, gelo de coco, retirada no balcão e entrega com horário noturno estendido. Venda proibida para menores de 18 anos.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0c0a08">
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Distribuidora Point Vip">
+  <meta property="og:title" content="Distribuidora Point Vip | Bebidas, Destilados &amp; Copões em Ibiporã – PR">
+  <meta property="og:description" content="Experiência 3D interativa com destilados, copões montados na hora, cervejas geladas e duas unidades em Ibiporã – PR. Atendimento noturno estendido.">
+
+  <!-- PWA & Crawler Metadata -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230c0a08'/%3E%3Crect x='4' y='4' width='56' height='56' rx='11' fill='none' stroke='%23da9638' stroke-width='2.5'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Georgia,serif' font-size='26' font-weight='700' fill='%23eebe65'%3EPV%3C/text%3E%3C/svg%3E">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Google Structured Data (LocalBusiness / LiquorStore — Ibiporã, PR) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LiquorStore",
+    "name": "Distribuidora Point Vip",
+    "description": "Distribuidora de bebidas e conveniência em Ibiporã (PR) voltada para pedidos rápidos, retirada no balcão, entrega e itens de festa, com copões montados, cervejas geladas e destilados.",
+    "foundingDate": "2020",
+    "priceRange": "$$",
+    "areaServed": {
+      "@type": "City",
+      "name": "Ibiporã",
+      "addressRegion": "PR",
+      "addressCountry": "BR"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Av. Engenheiro Francisco Beltrão, 271",
+      "addressLocality": "Ibiporã",
+      "addressRegion": "PR",
+      "addressCountry": "BR"
+    },
+    "department": [
+      {
+        "@type": "LiquorStore",
+        "name": "Distribuidora Point Vip — Loja 1",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Av. Engenheiro Francisco Beltrão, 271",
+          "addressLocality": "Ibiporã",
+          "addressRegion": "PR",
+          "addressCountry": "BR"
+        }
+      },
+      {
+        "@type": "LiquorStore",
+        "name": "Distribuidora Point Vip — Loja 2",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Av. Paraná, 831",
+          "addressLocality": "Ibiporã",
+          "addressRegion": "PR",
+          "addressCountry": "BR"
+        }
+      }
+    ],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "5.0",
+      "reviewCount": "1",
+      "bestRating": "5"
+    },
+    "sameAs": [
+      "https://www.instagram.com/distribuidora_point_vip/",
+      "https://www.facebook.com/search/top?q=Pointvip%20Distribuidora%20de%20Bebidas"
+    ]
+  }
+  </script>
+
+  <!-- Site Owner Optional Google Analytics 4 Configuration (loaded ONLY after user consent) -->
+  <script>
+    window.POINT_VIP_CONFIG = {
+      ga4MeasurementId: '', // Insira seu ID GA4 (ex.: 'G-XXXXXXXXXX') quando publicar
+      instagramUrl: 'https://www.instagram.com/distribuidora_point_vip/',
+      facebookUrl: 'https://www.facebook.com/search/top?q=Pointvip%20Distribuidora%20de%20Bebidas'
+    };
+  </script>
+  <script src="compliance.js"></script>
+</head>
+<body>
+  <a href="#conteudo-principal" class="skip-link visually-hidden">Pular para o conteúdo principal</a>
+
+  <!-- Top scroll indicator -->
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Dynamic Spirits Backlight & Persistent Full-Viewport 3D WebGL Canvas -->
+  <div class="ambient-aura" aria-hidden="true"></div>
+  <canvas id="webgl-stage" aria-hidden="true"></canvas>
+
+  <!-- ====================================================================
+       SITE HEADER
+       ==================================================================== -->
+  <header id="site-header" class="site-header">
+    <div class="header-inner">
+      <a href="#topo" class="brand-mark" aria-label="Distribuidora Point Vip — Início">
+        <span class="brand-name">Point Vip</span>
+        <span class="brand-sub">Ibiporã · PR</span>
+      </a>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Principal">
+        <ul>
+          <li><a href="#adega-3d">Adega 3D</a></li>
+          <li><a href="#copoes">Copões VIP</a></li>
+          <li><a href="#cardapio">Cardápio</a></li>
+          <li><a href="#unidades">Unidades</a></li>
+          <li><a href="#privacidade-central">Privacidade</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button id="btn-toggle-motion" type="button" class="btn-ghost-sm">Pausar 3D</button>
+        <button type="button" class="btn-bag" data-open-dialog="bag-dialog" aria-label="Abrir lista de pedido">
+          <span>Pedido</span>
+          <span class="bag-count" data-bag-count>0</span>
+        </button>
+        <button
+          id="mobile-menu-btn"
+          type="button"
+          class="btn-ghost-sm mobile-menu-btn"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+          aria-label="Abrir menu"
+        >
+          Menu
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="topo">
+    <!-- ====================================================================
+         SECTION 1 — CINEMATIC HERO WITH FLOATING 3D WHISKEY BOTTLES
+         ==================================================================== -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Distribuidora de Bebidas &amp; Conveniência · Desde 2020</p>
+          <h1 id="conteudo-principal" class="display-title hero-title" tabindex="-1">
+            A noite de Ibiporã pede um <span class="italic-accent">trago à altura.</span>
+          </h1>
+          <p class="hero-subtitle">
+            Destilados clássicos, copões montados na hora, cervejas trincando e gelo de coco — com retirada rápida no balcão, entrega na cidade e funcionamento noturno estendido.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#adega-3d" class="btn-primary">Explorar Garrafas 3D</a>
+            <a href="#copoes" class="btn-secondary">Montar Copão VIP</a>
+            <button type="button" class="btn-secondary" data-open-dialog="bag-dialog">Fazer Pedido Rápido</button>
+          </div>
+
+          <div class="hero-gesture-hint">
+            <span class="gesture-key">Arraste em 360°</span>
+            <span>Gire o Jack Daniel's e o Red Label flutuantes ou deslize para o lado</span>
+          </div>
+        </div>
+
+        <!-- Interactive 3D Pointer Hit-Zone aligned to WebGL floating duo -->
+        <div
+          id="hero-3d-zone"
+          class="hero-3d-zone"
+          aria-label="Palco interativo 3D: arraste para girar as garrafas de uísque flutuantes ou use as setas para alternar"
+        >
+          <div class="hero-3d-hud">
+            <button type="button" data-bottle-step="-1" aria-label="Garrafa anterior">&larr;</button>
+            <span id="hero-active-label">Jack Daniel's · 3D</span>
+            <button type="button" data-bottle-step="1" aria-label="Próxima garrafa">&rarr;</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="hero-meta-strip">
+          <div class="meta-cell">
+            <span class="meta-label">Avaliação Google</span>
+            <span class="meta-value">5,0 &#9733; no Google Maps</span>
+          </div>
+          <div class="meta-cell">
+            <span class="meta-label">Horário Noturno</span>
+            <span class="meta-value">Estendido até 00h / 03h*</span>
+          </div>
+          <div class="meta-cell">
+            <span class="meta-label">Duas Unidades</span>
+            <span class="meta-value">Av. F. Beltrão &amp; Av. Paraná</span>
+          </div>
+          <div class="meta-cell">
+            <span class="meta-label">Logística Rápida</span>
+            <span class="meta-value">Retirada no Balcão &amp; Entrega</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 2 — ADEGA 3D INTERATIVA (ORBITAL STAGE + HORIZONTAL CAROUSEL)
+         ==================================================================== -->
+    <section id="adega-3d" class="adega-section section-pad">
+      <div class="container">
+        <div class="reveal-on-scroll">
+          <p class="eyebrow">Adega Interativa em Tempo Real</p>
+          <h2 class="section-title">
+            Gire, incline e <span class="italic-accent">role para o lado.</span>
+          </h2>
+          <p class="section-lead">
+            Nossas garrafas em modelo 3D reagem ao seu toque e à rolagem da página. Arraste sobre o palco para girar em 360°, deslize para os lados para orbitar entre os rótulos e observe o líquido se mover dentro do vidro.
+          </p>
+        </div>
+
+        <div class="adega-layout" style="margin-top: 2.25rem;">
+          <!-- 3D Orbital Stage Viewport -->
+          <div id="stage-3d-zone" class="stage-3d-viewport">
+            <div class="stage-top-bar">
+              <span id="stage-bottle-badge" class="stage-badge">01 / 04 · Tennessee Whiskey</span>
+              <span class="stage-badge">Arraste 360° ou Shift + Scroll</span>
+            </div>
+
+            <div class="stage-toolbar">
+              <div class="stage-action-group">
+                <button id="btn-toggle-pour" type="button" class="stage-chip" aria-pressed="false">
+                  Inclinar &amp; Servir
+                </button>
+                <button id="btn-toggle-zoom" type="button" class="stage-chip" aria-pressed="false">
+                  Zoom Rótulo
+                </button>
+                <button id="btn-toggle-ice" type="button" class="stage-chip" aria-pressed="false">
+                  Mais Gelo 3D
+                </button>
+              </div>
+
+              <label class="stage-angle-control" for="stage-angle-slider">
+                <span>Ângulo</span>
+                <input id="stage-angle-slider" type="range" min="0" max="360" value="0">
+                <span id="stage-angle-readout">0°</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Synchronized Bottle Dossier Panel -->
+          <article class="bottle-dossier reveal-on-scroll">
+            <span id="dossier-origin" class="dossier-origin">Lynchburg, Tennessee · EUA</span>
+            <h3 id="dossier-title" class="dossier-title">Jack Daniel's Old No. 7</h3>
+            <p id="dossier-desc" class="dossier-desc">
+              Garrafa quadrada icônica, suavizada gota a gota em carvão de bordo açucareiro. Notas de caramelo queimado, baunilha e carvalho tostado.
+            </p>
+
+            <dl class="dossier-specs">
+              <div>
+                <dt>Teor</dt>
+                <dd id="dossier-abv">40% ABV</dd>
+              </div>
+              <div>
+                <dt>Formato</dt>
+                <dd id="dossier-vol">1 Litro / Copão</dd>
+              </div>
+              <div>
+                <dt>Sugestão</dt>
+                <dd id="dossier-serve">Gelo de Coco + Energético</dd>
+              </div>
+            </dl>
+
+            <div class="dossier-pairing">
+              <strong>Dica Point Vip:</strong>
+              <span id="dossier-pairing-text">Peça no Copão VIP com energético gelado e gelo de coco para realçar as notas doces de baunilha.</span>
+            </div>
+
+            <div style="display: flex; flex-wrap: wrap; gap: 0.75rem;">
+              <button id="dossier-add-btn" type="button" class="btn-primary">Adicionar ao Pedido</button>
+              <a href="#copoes" class="btn-secondary">Personalizar no Copão</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Accessible Horizontal Scroll-Snap Bottle Carousel (Modern Web Guidance) -->
+        <div
+          class="bottle-carousel"
+          role="region"
+          aria-roledescription="carrossel"
+          aria-label="Seleção de garrafas 3D"
+        >
+          <div class="carousel-header">
+            <span class="carousel-hint">Role horizontalmente ou clique para trazer a garrafa 3D à frente</span>
+            <div class="carousel-nav-btns">
+              <button type="button" class="carousel-btn" data-bottle-step="-1" aria-label="Garrafa anterior">&larr;</button>
+              <button type="button" class="carousel-btn" data-bottle-step="1" aria-label="Próxima garrafa">&rarr;</button>
+            </div>
+          </div>
+
+          <div id="bottle-carousel-track" class="carousel-track" tabindex="0" role="group" aria-label="Rótulos em destaque">
+            <button type="button" class="bottle-slide is-active" role="group" aria-roledescription="slide" aria-label="1 de 4: Jack Daniel's Old No. 7">
+              <span class="slide-index">01 · WHISKEY</span>
+              <span class="slide-name">Jack Daniel's</span>
+              <span class="slide-meta">Tennessee Sour Mash · Garrafa 1L ou Copão VIP</span>
+            </button>
+
+            <button type="button" class="bottle-slide" role="group" aria-roledescription="slide" aria-label="2 de 4: Johnnie Walker Red Label">
+              <span class="slide-index">02 · SCOTCH</span>
+              <span class="slide-name">Red Label</span>
+              <span class="slide-meta">Blended Scotch · Rótulo 24° · Combos de Festa</span>
+            </button>
+
+            <button type="button" class="bottle-slide" role="group" aria-roledescription="slide" aria-label="3 de 4: Gin Tanqueray">
+              <span class="slide-index">03 · LONDON DRY</span>
+              <span class="slide-name">Gin Tanqueray</span>
+              <span class="slide-meta">4 Botânicos · Estrela dos Copões c/ Gelo de Coco</span>
+            </button>
+
+            <button type="button" class="bottle-slide" role="group" aria-roledescription="slide" aria-label="4 de 4: Heineken &amp; Cervejas">
+              <span class="slide-index">04 · PURO MALTE</span>
+              <span class="slide-name">Heineken &amp; Geladas</span>
+              <span class="slide-meta">Heineken, Amstel 600ml, Corona e Coronita</span>
+            </button>
+          </div>
+
+          <p id="carousel-status-live" class="visually-hidden" role="status" aria-live="polite"></p>
+          <nav id="carousel-markers" class="carousel-markers" aria-label="Escolher garrafa 3D"></nav>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 3 — ATELIER DE COPÕES MONTADOS
+         ==================================================================== -->
+    <section id="copoes" class="copao-section section-pad">
+      <div class="container">
+        <div class="reveal-on-scroll">
+          <p class="eyebrow">Especialidade da Casa</p>
+          <h2 class="section-title">
+            Monte seu <span class="italic-accent">Copão Point Vip</span> na hora.
+          </h2>
+          <p class="section-lead">
+            Escolha o destilado, combine com o energético ou tônica de sua preferência e finalize com nosso gelo de coco ou sabores. O copão já vai direto para sua lista de pedido.
+          </p>
+        </div>
+
+        <div class="copao-grid">
+          <div class="copao-preview-card reveal-on-scroll">
+            <canvas id="copao-canvas" width="320" height="420" role="img" aria-label="Prévia visual interativa do Copão Point Vip personalizado"></canvas>
+            <div>
+              <h3 id="copao-title-readout" class="copao-summary-title">Copão de Jack Daniel's</h3>
+              <p id="copao-notes-readout" class="copao-summary-notes">Energético Tradicional · Gelo de Coco · Montado na hora</p>
+            </div>
+            <button id="add-copao-btn" type="button" class="btn-primary">Adicionar este Copão ao Pedido</button>
+          </div>
+
+          <div class="copao-controls reveal-on-scroll">
+            <fieldset class="builder-fieldset">
+              <legend>1. Escolha a Base do Copão</legend>
+              <div class="option-grid">
+                <button type="button" class="option-pill" data-copao-base="0" aria-pressed="true">Jack Daniel's</button>
+                <button type="button" class="option-pill" data-copao-base="1" aria-pressed="false">Red Label</button>
+                <button type="button" class="option-pill" data-copao-base="2" aria-pressed="false">Gin Tanqueray</button>
+                <button type="button" class="option-pill" data-copao-base="3" aria-pressed="false">Campari</button>
+                <button type="button" class="option-pill" data-copao-base="4" aria-pressed="false">Morango Especial</button>
+              </div>
+            </fieldset>
+
+            <fieldset class="builder-fieldset">
+              <legend>2. Escolha o Acompanhamento</legend>
+              <div class="option-grid">
+                <button type="button" class="option-pill" data-copao-mixer="0" aria-pressed="true">Energético Tradicional</button>
+                <button type="button" class="option-pill" data-copao-mixer="1" aria-pressed="false">Energético Tropical</button>
+                <button type="button" class="option-pill" data-copao-mixer="2" aria-pressed="false">Água Tônica</button>
+                <button type="button" class="option-pill" data-copao-mixer="3" aria-pressed="false">Suco de Laranja</button>
+              </div>
+            </fieldset>
+
+            <fieldset class="builder-fieldset">
+              <legend>3. Escolha o Gelo</legend>
+              <div class="option-grid">
+                <button type="button" class="option-pill" data-copao-ice="0" aria-pressed="true">Gelo de Coco</button>
+                <button type="button" class="option-pill" data-copao-ice="1" aria-pressed="false">Gelo de Melancia</button>
+                <button type="button" class="option-pill" data-copao-ice="2" aria-pressed="false">Gelo de Maracujá</button>
+                <button type="button" class="option-pill" data-copao-ice="3" aria-pressed="false">Gelo Tradicional</button>
+              </div>
+            </fieldset>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 4 — EDITORIAL CATALOG & SEARCH
+         ==================================================================== -->
+    <section id="cardapio" class="catalog-section section-pad">
+      <div class="container">
+        <div class="catalog-head reveal-on-scroll">
+          <div>
+            <p class="eyebrow">Catálogo &amp; Conveniência</p>
+            <h2 class="section-title">
+              Cervejas, destilados e <span class="italic-accent">itens de festa.</span>
+            </h2>
+          </div>
+          <p class="section-lead">
+            Monte sua lista para retirada no balcão ou consulta de entrega em Ibiporã. Valores e disponibilidade atualizada são confirmados diretamente pela unidade.
+          </p>
+        </div>
+
+        <div class="catalog-controls">
+          <div class="category-tabs" role="group" aria-label="Filtrar catálogo por categoria">
+            <button type="button" class="cat-tab" data-cat-filter="all" aria-pressed="true">Todos</button>
+            <button type="button" class="cat-tab" data-cat-filter="copoes" aria-pressed="false">Copões</button>
+            <button type="button" class="cat-tab" data-cat-filter="destilados" aria-pressed="false">Destilados</button>
+            <button type="button" class="cat-tab" data-cat-filter="cervejas" aria-pressed="false">Cervejas</button>
+            <button type="button" class="cat-tab" data-cat-filter="conveniencia" aria-pressed="false">Gelo &amp; Conveniência</button>
+          </div>
+
+          <search class="catalog-search">
+            <label for="catalog-search-input" class="visually-hidden">Buscar bebidas no cardápio</label>
+            <input
+              id="catalog-search-input"
+              type="search"
+              placeholder="Buscar Heineken, Jack, Gelo..."
+              autocomplete="off"
+            >
+          </search>
+        </div>
+
+        <ul id="catalog-list" class="menu-list" role="list"></ul>
+
+        <div class="catalog-legal-note">
+          <strong>Aviso de conformidade (+18):</strong> A comercialização de bebidas alcoólicas e itens de conveniência restritos destina-se exclusivamente a maiores de 18 anos (Lei Federal nº 13.106/2015), mediante conferência na retirada ou entrega. As marcas exibidas são propriedades registradas de seus respectivos fabricantes e constam apenas para identificação do portfólio comercializado.
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 5 — UNIDADES EM IBIPORÃ & LOGÍSTICA NOTURNA
+         ==================================================================== -->
+    <section id="unidades" class="units-section section-pad">
+      <div class="container">
+        <div class="reveal-on-scroll">
+          <p class="eyebrow">Ibiporã · Paraná · Ativa Desde 2020</p>
+          <h2 class="section-title">
+            Duas lojas para <span class="italic-accent">retirada rápida</span> e entrega.
+          </h2>
+          <p class="section-lead">
+            Presença consolidada em Ibiporã (incluindo referência de mapa em Zanoni), avaliação 5,0 no Google Maps e atendimento estendido para acompanhar seu ritmo noturno.
+          </p>
+        </div>
+
+        <div class="units-grid">
+          <article class="unit-card reveal-on-scroll">
+            <div>
+              <span class="unit-tag">Unidade 01 · Ibiporã</span>
+              <h3>Point Vip — Loja 1</h3>
+              <address class="unit-address">
+                Av. Engenheiro Francisco Beltrão, 271<br>
+                Ibiporã – PR · Brasil
+              </address>
+              <ul class="unit-meta-list" role="list">
+                <li><strong>Serviços:</strong> Retirada rápida no balcão, copões montados e entrega local</li>
+                <li><strong>Horário noturno:</strong> Estendido até 00h ou 03h (conforme o dia da semana)</li>
+                <li><strong>Referência de mapa:</strong> Região de Zanoni / Ibiporã – PR</li>
+              </ul>
+            </div>
+            <div class="unit-actions">
+              <a
+                class="btn-primary"
+                href="https://www.google.com/maps/search/?api=1&amp;query=Av.+Engenheiro+Francisco+Beltr%C3%A3o,+271,+Ibipor%C3%A3+-+PR"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Ver Rota no Google Maps
+              </a>
+              <button type="button" class="btn-secondary" data-open-dialog="bag-dialog">Montar Pedido</button>
+            </div>
+          </article>
+
+          <article class="unit-card reveal-on-scroll">
+            <div>
+              <span class="unit-tag">Unidade 02 · Ibiporã</span>
+              <h3>Point Vip — Loja 2</h3>
+              <address class="unit-address">
+                Av. Paraná, 831<br>
+                Ibiporã – PR · Brasil
+              </address>
+              <ul class="unit-meta-list" role="list">
+                <li><strong>Serviços:</strong> Retirada expressa, destilados, cervejas geladas e itens de festa</li>
+                <li><strong>Horário noturno:</strong> Funcionamento noturno estendido (consultar expediente do dia)</li>
+                <li><strong>Cadastro ativo:</strong> Comércio varejista de bebidas em Ibiporã desde 2020</li>
+              </ul>
+            </div>
+            <div class="unit-actions">
+              <a
+                class="btn-primary"
+                href="https://www.google.com/maps/search/?api=1&amp;query=Av.+Paran%C3%A1,+831,+Ibipor%C3%A3+-+PR"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Ver Rota no Google Maps
+              </a>
+              <button type="button" class="btn-secondary" data-open-dialog="bag-dialog">Montar Pedido</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="social-strip reveal-on-scroll">
+          <div>
+            <p class="eyebrow" style="margin-bottom: 0.4rem;">Canais Oficiais</p>
+            <p style="margin: 0; color: var(--ink-secondary); max-width: 58ch;">
+              Confira o cardápio atualizado do dia, promoções de combos e horários de entrega acompanhando nossas redes oficiais.
+            </p>
+          </div>
+          <div style="display: flex; flex-wrap: wrap; gap: 0.7rem;">
+            <a
+              class="btn-primary"
+              href="https://www.instagram.com/distribuidora_point_vip/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Instagram @distribuidora_point_vip
+            </a>
+            <a
+              class="btn-secondary"
+              href="https://www.facebook.com/search/top?q=Pointvip%20Distribuidora%20de%20Bebidas"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Facebook Pointvip
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 6 — FAQ & CENTRAL DE PRIVACIDADE / REGRAS DO GOOGLE (LGPD)
+         ==================================================================== -->
+    <section id="privacidade-central" class="trust-section section-pad">
+      <div class="container">
+        <div class="reveal-on-scroll">
+          <p class="eyebrow">Transparência, LGPD &amp; Políticas do Google</p>
+          <h2 class="section-title">
+            Dúvidas rápidas e <span class="italic-accent">controle total</span> dos seus dados.
+          </h2>
+        </div>
+
+        <div class="trust-grid">
+          <!-- Exclusive Native <details> Accordion (no headings inside <summary>) -->
+          <div class="faq-list reveal-on-scroll" role="region" aria-label="Perguntas frequentes">
+            <details name="faq-pointvip" open>
+              <summary>Como faço para confirmar valores e disponibilidade de entrega?</summary>
+              <p>
+                Adicione os itens desejados (cervejas, destilados, copões montados ou gelo) na sua lista de pedido clicando em "Pedido", escolha Retirada na Loja 1, Loja 2 ou Entrega (informando seu bairro em Ibiporã) e copie a mensagem pronta para enviar pelo Direct do Instagram @distribuidora_point_vip ou canal oficial da loja.
+              </p>
+            </details>
+
+            <details name="faq-pointvip">
+              <summary>Qual o horário de funcionamento noturno?</summary>
+              <p>
+                A Distribuidora Point Vip opera com atendimento estendido em horários noturnos, podendo funcionar até 00h ou 03h conforme o dia da semana e a unidade (Av. Eng. Francisco Beltrão, 271 ou Av. Paraná, 831). Recomendamos confirmar o horário do dia em nosso Instagram.
+              </p>
+            </details>
+
+            <details name="faq-pointvip">
+              <summary>Como funcionam os cookies e o Google Consent Mode v2 neste site?</summary>
+              <p>
+                Seguimos rigorosamente as diretrizes da LGPD (Lei nº 13.709/2018) e a Política de Consentimento de Usuários do Google (Google Consent Mode v2). Por padrão, todos os cookies de estatística e publicidade iniciam bloqueados (denied) e só são ativados mediante seu consentimento expresso, que pode ser alterado ou revogado a qualquer momento no painel ao lado.
+              </p>
+            </details>
+
+            <details name="faq-pointvip">
+              <summary>Por que existe verificação de idade (+18)?</summary>
+              <p>
+                Em cumprimento à Lei Federal nº 13.106/2015, às normas do CONAR e às Políticas do Google para bebidas alcoólicas, o acesso ao catálogo e a venda de produtos alcoólicos são estritamente proibidos para menores de 18 anos.
+              </p>
+            </details>
+          </div>
+
+          <!-- Live Google Consent Mode v2 & LGPD Control Panel -->
+          <aside class="compliance-panel reveal-on-scroll" aria-label="Painel de Privacidade e Consentimento">
+            <div>
+              <p class="eyebrow" style="margin-bottom: 0.45rem;">Status em Tempo Real · Google Consent Mode v2</p>
+              <p style="margin: 0; font-size: 0.9rem; color: var(--ink-secondary);">
+                Audite seu recibo de consentimento, ajuste categorias de cookies ou exerça seus direitos da LGPD (Art. 18) instantaneamente.
+              </p>
+            </div>
+
+            <div class="compliance-status-grid">
+              <div class="status-tile">
+                <span class="status-tile-label">Analytics (analytics_storage)</span>
+                <span id="status-analytics" class="status-tile-val is-denied">Bloqueado (denied)</span>
+              </div>
+              <div class="status-tile">
+                <span class="status-tile-label">Google Ads (ad_storage)</span>
+                <span id="status-ads" class="status-tile-val is-denied">Bloqueado (denied)</span>
+              </div>
+              <div class="status-tile">
+                <span class="status-tile-label">Personalização (ad_personalization)</span>
+                <span id="status-personalization" class="status-tile-val is-denied">Bloqueado (denied)</span>
+              </div>
+              <div class="status-tile">
+                <span class="status-tile-label">Recibo LGPD</span>
+                <span id="status-receipt" class="status-tile-val">Aguardando escolha</span>
+              </div>
+            </div>
+
+            <div class="policy-btn-row">
+              <button type="button" class="btn-primary" data-open-dialog="cookie-prefs-dialog">Gerenciar Cookies</button>
+              <button type="button" class="btn-secondary" data-open-dialog="privacy-dialog">Política de Privacidade</button>
+              <button type="button" class="btn-secondary" data-open-dialog="cookies-doc-dialog">Política de Cookies</button>
+              <button type="button" class="btn-secondary" data-open-dialog="terms-dialog">Termos de Uso</button>
+            </div>
+
+            <div style="display: flex; flex-wrap: wrap; gap: 0.55rem; padding-top: 0.85rem; border-top: 1px solid var(--hairline);">
+              <button id="lgpd-export-btn" type="button" class="btn-ghost-sm">Exportar Meus Dados (JSON)</button>
+              <button id="lgpd-erase-btn" type="button" class="btn-ghost-sm">Apagar Dados &amp; Revogar Cookies</button>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ====================================================================
+       EDITORIAL FOOTER
+       ==================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-col">
+          <div class="brand-mark" style="margin-bottom: 0.85rem;">
+            <span class="brand-name">Distribuidora Point Vip</span>
+          </div>
+          <p style="margin: 0; font-size: 0.9rem; color: var(--ink-secondary); max-width: 42ch;">
+            Distribuidora de bebidas e conveniência em Ibiporã (PR) desde 2020. Avaliação 5,0 no Google Maps.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h2>Unidades Ibiporã – PR</h2>
+          <ul class="footer-links" role="list">
+            <li>Loja 1: Av. Eng. Francisco Beltrão, 271</li>
+            <li>Loja 2: Av. Paraná, 831</li>
+            <li>Mapa / Referência: Zanoni – Ibiporã, PR</li>
+            <li><a href="https://www.instagram.com/distribuidora_point_vip/" target="_blank" rel="noopener noreferrer">Instagram: @distribuidora_point_vip</a></li>
+            <li><a href="https://www.facebook.com/search/top?q=Pointvip%20Distribuidora%20de%20Bebidas" target="_blank" rel="noopener noreferrer">Facebook: Pointvip Distribuidora</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h2>Políticas &amp; Conformidade Google</h2>
+          <ul class="footer-links" role="list">
+            <li><a href="privacidade.html">Política de Privacidade (Página)</a> · <button type="button" data-open-dialog="privacy-dialog">[Abrir rápido]</button></li>
+            <li><a href="cookies.html">Política de Cookies (Página)</a> · <button type="button" data-open-dialog="cookies-doc-dialog">[Abrir rápido]</button></li>
+            <li><a href="termos.html">Termos de Uso &amp; +18 (Página)</a> · <button type="button" data-open-dialog="terms-dialog">[Abrir rápido]</button></li>
+            <li><button type="button" data-open-dialog="cookie-prefs-dialog">Preferências de Cookies (Consent Mode v2)</button></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="responsible-banner" role="note" aria-label="Aviso legal de consumo responsável">
+        <span class="age-stamp">+18</span>
+        <p style="margin: 0;">
+          <strong>Venda e consumo proibidos para menores de 18 anos</strong> (Lei Federal nº 13.106/2015). Aprecie com moderação. Se beber, não dirija.
+        </p>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2020–2026 Distribuidora Point Vip · Ibiporã, PR. Todos os direitos reservados.</span>
+        <span>Conformidade LGPD (Lei nº 13.709/2018) &amp; Google Consent Mode v2</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ====================================================================
+       PERSISTENT COOKIE CONSENT BANNER (GOOGLE CONSENT MODE v2 & LGPD)
+       Equal prominence buttons: Aceitar todos / Rejeitar opcionais / Personalizar
+       ==================================================================== -->
+  <aside id="cookie-banner" class="cookie-banner" aria-label="Aviso de privacidade e cookies" hidden>
+    <div class="cookie-banner-text">
+      <h2>Sua privacidade e cookies na Point Vip</h2>
+      <p>
+        Utilizamos cookies essenciais para o funcionamento do site (como verificação +18 e sua lista de pedido) e, somente com sua autorização, cookies de estatística e publicidade compatíveis com o <strong>Google Consent Mode v2</strong> e a <strong>LGPD</strong>.
+        <button type="button" data-open-dialog="privacy-dialog" style="background:none;border:0;color:var(--amber-bright);text-decoration:underline;cursor:pointer;padding:0;font:inherit;">Ler Política de Privacidade</button>.
+      </p>
+    </div>
+    <div class="cookie-banner-actions">
+      <button id="cookie-reject-all" type="button" class="cookie-btn-equal">Rejeitar opcionais</button>
+      <button id="cookie-customize-btn" type="button" class="cookie-btn-equal">Personalizar</button>
+      <button id="cookie-accept-all" type="button" class="cookie-btn-equal is-accept">Aceitar todos</button>
+    </div>
+  </aside>
+
+  <!-- ====================================================================
+       NATIVE <dialog> 1: VERIFICAÇÃO DE MAIORIDADE (+18)
+       ==================================================================== -->
+  <dialog id="age-gate-dialog" class="vip-dialog" closedby="none" aria-labelledby="age-gate-title">
+    <div class="dialog-body" style="padding: 2rem 1.75rem;">
+      <div class="age-gate-seal" aria-hidden="true">+18</div>
+      <h1 id="age-gate-title" style="font-family: var(--font-display); font-size: 2rem; color: var(--ink-primary); margin: 0;">
+        Você tem 18 anos ou mais?
+      </h1>
+      <p>
+        Este site da <strong>Distribuidora Point Vip (Ibiporã – PR)</strong> apresenta catálogo de bebidas alcoólicas e itens de conveniência restritos. De acordo com a Lei nº 13.106/2015 e as políticas do Google, o acesso é exclusivo para maiores de 18 anos.
+      </p>
+
+      <div class="age-gate-actions">
+        <button id="age-confirm-btn" type="button" class="btn-primary" autofocus>Sim, tenho 18+</button>
+        <button id="age-deny-btn" type="button" class="btn-secondary">Sou menor de 18</button>
+      </div>
+
+      <div id="age-underage-msg" hidden style="margin-top: 0.75rem; padding: 0.9rem; border-radius: var(--radius-sm); background: var(--crimson-soft); border: 1px solid hsl(356 64% 48% / 0.4); color: var(--ink-primary);">
+        <strong>Acesso restrito:</strong> A venda e a promoção de bebidas alcoólicas são proibidas para menores de 18 anos no Brasil.
+        <div style="margin-top: 0.6rem;">
+          <a href="https://www.google.com" class="btn-ghost-sm" style="text-decoration:none;">Sair do site</a>
+        </div>
+      </div>
+
+      <p style="font-size: 0.78rem; color: var(--ink-muted); margin-top: 0.25rem;">
+        Beba com moderação. Se beber, não dirija.
+      </p>
+    </div>
+  </dialog>
+
+  <!-- ====================================================================
+       NATIVE <dialog> 2: CENTRAL DE PREFERÊNCIAS DE COOKIES (GOOGLE CONSENT v2)
+       ==================================================================== -->
+  <dialog id="cookie-prefs-dialog" class="vip-dialog" closedby="any" aria-labelledby="cookie-prefs-title">
+    <div class="dialog-head">
+      <h1 id="cookie-prefs-title">Preferências de Cookies &amp; Google Consent Mode v2</h1>
+      <form method="dialog">
+        <button type="submit" class="dialog-close-btn" aria-label="Fechar preferências de cookies">&times;</button>
+      </form>
+    </div>
+
+    <div class="dialog-body">
+      <p>
+        Escolha abaixo quais categorias de cookies você autoriza. Suas escolhas atualizam imediatamente os sinais do <strong>Google Consent Mode v2</strong> e ficam registradas com recibo auditável conforme a LGPD.
+      </p>
+
+      <div class="consent-toggle-row">
+        <div>
+          <strong>1. Estritamente Necessários (Sempre Ativos)</strong>
+          <small>Sinais <code>functionality_storage</code> e <code>security_storage</code>. Salvam sua confirmação +18, este consentimento e a sacola de pedido local.</small>
+        </div>
+        <input type="checkbox" class="toggle-switch" checked disabled aria-label="Cookies estritamente necessários sempre ativos">
+      </div>
+
+      <div class="consent-toggle-row">
+        <div>
+          <strong>2. Estatísticas e Desempenho (Google Analytics)</strong>
+          <small>Controla <code>analytics_storage</code>. Ajuda a entender quais bebidas e horários são mais buscados em Ibiporã sem identificar você pessoalmente.</small>
+        </div>
+        <input id="toggle-analytics" type="checkbox" class="toggle-switch" aria-label="Ativar cookies de estatísticas e desempenho">
+      </div>
+
+      <div class="consent-toggle-row">
+        <div>
+          <strong>3. Publicidade e Medição (Google Ads)</strong>
+          <small>Controla <code>ad_storage</code> e <code>ad_user_data</code>. Permite mensurar campanhas locais e anúncios conforme as políticas de publicidade do Google.</small>
+        </div>
+        <input id="toggle-ads" type="checkbox" class="toggle-switch" aria-label="Ativar cookies de publicidade">
+      </div>
+
+      <div class="consent-toggle-row">
+        <div>
+          <strong>4. Personalização de Anúncios</strong>
+          <small>Controla <code>ad_personalization</code>. Permite exibir ofertas mais relevantes ao seu interesse quando habilitado.</small>
+        </div>
+        <input id="toggle-personalization" type="checkbox" class="toggle-switch" aria-label="Ativar personalização de anúncios">
+      </div>
+    </div>
+
+    <div class="dialog-foot">
+      <button id="modal-reject-all" type="button" class="cookie-btn-equal">Rejeitar opcionais</button>
+      <button id="modal-accept-all" type="button" class="cookie-btn-equal">Aceitar todos</button>
+      <button id="save-cookie-prefs" type="button" class="btn-primary">Salvar Preferências</button>
+    </div>
+  </dialog>
+
+  <!-- ====================================================================
+       NATIVE <dialog> 3: POLÍTICA DE PRIVACIDADE (LGPD + GOOGLE)
+       ==================================================================== -->
+  <dialog id="privacy-dialog" class="vip-dialog" closedby="any" aria-labelledby="privacy-doc-title">
+    <div class="dialog-head">
+      <h1 id="privacy-doc-title">Política de Privacidade (LGPD &amp; Google)</h1>
+      <form method="dialog">
+        <button type="submit" class="dialog-close-btn" aria-label="Fechar Política de Privacidade">&times;</button>
+      </form>
+    </div>
+    <div class="dialog-body">
+      <p><strong>Última atualização:</strong> Dezembro de 2026 · <strong>Versão:</strong> 2026.1</p>
+      <h2>1. Identificação do Controlador</h2>
+      <p>
+        A <strong>Distribuidora Point Vip</strong>, comércio varejista de bebidas e conveniência ativo desde 2020 em Ibiporã – PR (Loja 1: Av. Engenheiro Francisco Beltrão, 271; Loja 2: Av. Paraná, 831), atua como controladora dos dados pessoais tratados neste site, em conformidade com a Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018 — LGPD) e com as Políticas de Privacidade e Consentimento de Usuários do Google.
+      </p>
+
+      <h2>2. Dados Coletados e Finalidades</h2>
+      <ul>
+        <li><strong>Preferências técnicas locais:</strong> registro da confirmação de maioridade (+18), escolhas de cookies (com recibo anônimo) e itens adicionados à lista de pedido local no seu navegador.</li>
+        <li><strong>Dados informados voluntariamente para pedidos:</strong> caso você opte por enviar uma consulta de pedido pelo Instagram ou canais oficiais, o bairro/região em Ibiporã e os itens escolhidos são usados exclusivamente para confirmar disponibilidade, valores e logística de retirada ou entrega.</li>
+        <li><strong>Métricas e serviços Google (somente com consentimento):</strong> caso autorizados no painel de cookies, sinais de navegação agregados podem ser tratados pelo Google Analytics / Google Ads respeitando o <strong>Google Consent Mode v2</strong> e a Política de Privacidade do Google (<a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer" style="color:var(--amber-bright);">Como o Google utiliza dados de sites parceiros</a>).</li>
+      </ul>
+
+      <h2>3. Bases Legais (Art. 7º da LGPD)</h2>
+      <p>
+        Tratamos dados com base no cumprimento de obrigação legal (verificação +18 — Lei nº 13.106/2015), execução de procedimentos preliminares de pedido a pedido do titular, legítimo interesse para segurança básica e <strong>consentimento explícito</strong> para cookies opcionais de estatística e publicidade.
+      </p>
+
+      <h2>4. Direitos do Titular (Art. 18 da LGPD)</h2>
+      <p>
+        Você tem direito a confirmar a existência de tratamento, acessar, corrigir, exportar, anonimizar ou eliminar seus dados, bem como revogar o consentimento a qualquer momento diretamente na seção "Transparência, LGPD &amp; Políticas do Google" deste site ou pelos nossos canais oficiais em Ibiporã.
+      </p>
+
+      <h2>5. Segurança e Retenção</h2>
+      <p>
+        Não vendemos dados pessoais a terceiros. As preferências de cookies permanecem armazenadas por até 180 dias ou até a revogação pelo usuário. Sinais de Global Privacy Control (GPC) e Do Not Track (DNT) do navegador são respeitados.
+      </p>
+    </div>
+    <div class="dialog-foot">
+      <a href="privacidade.html" class="btn-secondary">Abrir versão completa</a>
+      <form method="dialog">
+        <button type="submit" class="btn-primary">Entendi</button>
+      </form>
+    </div>
+  </dialog>
+
+  <!-- ====================================================================
+       NATIVE <dialog> 4: POLÍTICA DE COOKIES
+       ==================================================================== -->
+  <dialog id="cookies-doc-dialog" class="vip-dialog" closedby="any" aria-labelledby="cookies-doc-title">
+    <div class="dialog-head">
+      <h1 id="cookies-doc-title">Política de Cookies</h1>
+      <form method="dialog">
+        <button type="submit" class="dialog-close-btn" aria-label="Fechar Política de Cookies">&times;</button>
+      </form>
+    </div>
+    <div class="dialog-body">
+      <p>
+        Esta Política explica quais cookies e chaves de armazenamento local são utilizados no site da <strong>Distribuidora Point Vip</strong> e como você pode controlá-los.
+      </p>
+      <div class="policy-table-wrap">
+        <table class="policy-table">
+          <caption class="visually-hidden">Tabela de cookies e tecnologias de armazenamento utilizadas</caption>
+          <thead>
+            <tr>
+              <th scope="col">Nome</th>
+              <th scope="col">Categoria</th>
+              <th scope="col">Finalidade</th>
+              <th scope="col">Validade</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>pv_age_18</code></td>
+              <td>Essencial</td>
+              <td>Registra confirmação de maioridade (+18)</td>
+              <td>30 dias</td>
+            </tr>
+            <tr>
+              <td><code>pv_consent_v2</code></td>
+              <td>Essencial</td>
+              <td>Salva suas preferências do Google Consent Mode v2 e recibo LGPD</td>
+              <td>180 dias</td>
+            </tr>
+            <tr>
+              <td><code>pointvip_bag</code></td>
+              <td>Funcional</td>
+              <td>Mantém os itens da sua lista de pedido no dispositivo</td>
+              <td>Até limpeza</td>
+            </tr>
+            <tr>
+              <td><code>_ga</code> / <code>_gid</code></td>
+              <td>Estatística (Opcional)</td>
+              <td>Google Analytics 4 — ativado somente com seu aceite expresso</td>
+              <td>Até 2 anos / 24h</td>
+            </tr>
+            <tr>
+              <td><code>_gcl_au</code></td>
+              <td>Publicidade (Opcional)</td>
+              <td>Mensuração Google Ads — bloqueado por padrão (denied)</td>
+              <td>90 dias</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Você pode modificar ou revogar seu consentimento a qualquer momento pelo botão "Preferências de Cookies" no rodapé ou configurar o bloqueio diretamente nas opções do seu navegador (Chrome, Safari, Firefox ou Edge).
+      </p>
+    </div>
+    <div class="dialog-foot">
+      <button type="button" class="btn-secondary" data-open-dialog="cookie-prefs-dialog">Alterar Preferências</button>
+      <form method="dialog">
+        <button type="submit" class="btn-primary">Fechar</button>
+      </form>
+    </div>
+  </dialog>
+
+  <!-- ====================================================================
+       NATIVE <dialog> 5: TERMOS DE USO & CONSUMO RESPONSÁVEL
+       ==================================================================== -->
+  <dialog id="terms-dialog" class="vip-dialog" closedby="any" aria-labelledby="terms-doc-title">
+    <div class="dialog-head">
+      <h1 id="terms-doc-title">Termos de Uso &amp; Consumo Responsável</h1>
+      <form method="dialog">
+        <button type="submit" class="dialog-close-btn" aria-label="Fechar Termos de Uso">&times;</button>
+      </form>
+    </div>
+    <div class="dialog-body">
+      <h2>1. Aceitação e Maioridade (+18)</h2>
+      <p>
+        Ao acessar este site da Distribuidora Point Vip (Ibiporã – PR), você declara possuir 18 anos completos ou mais. A venda, entrega ou fornecimento de bebidas alcoólicas e itens de conveniência restritos a menores de 18 anos é crime previsto no Art. 243 do ECA (Lei nº 13.106/2015). Poderá ser exigido documento oficial com foto na retirada ou entrega.
+      </p>
+      <h2>2. Catálogo Informativo, Estoque e Valores</h2>
+      <p>
+        O catálogo e o montador de copões deste site têm caráter informativo e facilitam o envio da sua lista de pedido. Disponibilidade de estoque, taxas de entrega por região em Ibiporã, horários noturnos estendidos e valores vigentes são confirmados diretamente no atendimento da Loja 1 ou Loja 2.
+      </p>
+      <h2>3. Marcas de Terceiros e Modelos 3D Ilustrativos</h2>
+      <p>
+        As representações 3D de garrafas e rótulos (como Jack Daniel's, Johnnie Walker Red Label, Tanqueray e Heineken) são artísticas/ilustrativas para experiência interativa de catálogo. Todas as marcas pertencem exclusivamente aos seus respectivos detentores.
+      </p>
+      <h2>4. Consumo Responsável e Foro</h2>
+      <p>
+        Incentivamos exclusivamente o consumo consciente e moderado por adultos. Se beber, não dirija. Fica eleito o foro da Comarca de Ibiporã – PR para dirimir eventuais questões oriundas destes Termos.
+      </p>
+    </div>
+    <div class="dialog-foot">
+      <a href="termos.html" class="btn-secondary">Abrir versão completa</a>
+      <form method="dialog">
+        <button type="submit" class="btn-primary">Concordo</button>
+      </form>
+    </div>
+  </dialog>
+
+  <!-- ====================================================================
+       NATIVE <dialog> 6: SACOLA / MONTADOR DE PEDIDO RÁPIDO
+       ==================================================================== -->
+  <dialog id="bag-dialog" class="vip-dialog" closedby="any" aria-labelledby="bag-dialog-title">
+    <div class="dialog-head">
+      <h1 id="bag-dialog-title">Seu Pedido Point Vip</h1>
+      <form method="dialog">
+        <button type="submit" class="dialog-close-btn" aria-label="Fechar lista de pedido">&times;</button>
+      </form>
+    </div>
+    <div class="dialog-body">
+      <ul id="bag-items-list" class="bag-list" role="list"></ul>
+
+      <div class="order-form-grid">
+        <div class="form-field">
+          <label for="order-mode">Retirada ou Entrega</label>
+          <select id="order-mode">
+            <option value="retirada-loja1">Retirada — Loja 1 (Av. Eng. F. Beltrão, 271)</option>
+            <option value="retirada-loja2">Retirada — Loja 2 (Av. Paraná, 831)</option>
+            <option value="entrega">Entrega em Ibiporã – PR</option>
+          </select>
+        </div>
+
+        <div id="bairro-field-wrap" class="form-field" hidden>
+          <label for="order-bairro">Bairro / Região em Ibiporã</label>
+          <input id="order-bairro" type="text" placeholder="Ex.: Zanoni, Centro, San Rafael..." autocomplete="address-level3">
+        </div>
+      </div>
+
+      <div class="form-field">
+        <label for="order-obs">Observações (opcional)</label>
+        <input id="order-obs" type="text" placeholder="Ex.: gelo separado, horário desejado..." autocomplete="off">
+      </div>
+
+      <div>
+        <span style="display:block;font-family:var(--font-mono);font-size:0.7rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--amber-bright);margin-bottom:0.4rem;">
+          Mensagem Pronta para Enviar
+        </span>
+        <div id="order-message-preview" class="order-preview-box"></div>
+      </div>
+    </div>
+    <div class="dialog-foot">
+      <button id="clear-bag-btn" type="button" class="btn-ghost-sm">Limpar Lista</button>
+      <button id="copy-order-btn" type="button" class="btn-secondary">Copiar Pedido</button>
+      <a
+        href="https://www.instagram.com/distribuidora_point_vip/"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn-primary"
+      >
+        Enviar no Instagram @distribuidora_point_vip
+      </a>
+    </div>
+  </dialog>
+
+  <!-- Toast & Screen-Reader Live Region -->
+  <div id="toast-pill" class="toast-pill" aria-hidden="true"></div>
+  <div id="sr-announcer" class="visually-hidden" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="scene3d.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

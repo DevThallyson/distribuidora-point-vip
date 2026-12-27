@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Atualize o domínio abaixo quando publicar o site no seu endereço definitivo
+Sitemap: https://distribuidorapointvip.com.br/sitemap.xml
